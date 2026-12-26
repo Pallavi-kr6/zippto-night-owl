@@ -1,0 +1,3 @@
+-r requirements-analysis.txt
+playwright==1.63.0
+pypdf==6.17.0

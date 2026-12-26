@@ -1,0 +1,11 @@
+-- OFFICIAL QUESTIONS: none loaded yet. The question sheet was not part of the dataset download.
+-- Paste each official question below, verbatim, in this format, then run:  python official/run.py
+--
+-- -- Q1: <question text exactly as written by the organisers>
+-- -- interpretation: <what the number means for the business>
+-- --   (continuation lines start with "--   ")
+-- -- limitation: <what the data cannot tell us, if anything>
+-- SELECT ...;
+--
+-- Tables available: fact (one row per cleaned order, with margin parts), orders_clean, customers, stores,
+-- assignment, rider_cost. See sql/02_unit_economics.sql for the columns of fact.
