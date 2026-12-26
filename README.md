@@ -1,3 +1,4 @@
+
 # Zippto Night Owl: are late-night orders making or losing money?
 
 Losing. Night orders (00:00-04:00 IST) cost ₹24.4 each in the 8 weeks after launch, ₹7.15 lakh in total. The recommendation is to end free night delivery, keep Bengaluru, give Mumbai four weeks to break even, and pause Gurugram and Hyderabad. On the 8-week pattern that leaves about +₹0.16 lakh (95% range −₹0.27 to +₹0.60 lakh), which is break-even, not a profit. The city part is a projection, not a tested change.
@@ -71,3 +72,6 @@ Files run in order: `01_clean.sql`, `02_unit_economics.sql`, `03_summaries.sql`.
 - Cancelled orders carry no revenue or cost. Day store costs are not in the cost sheet, so day and night margins are not fully like for like.
 - The fee was randomised; night availability was not.
 - Items and promos tables were not supplied (`docs/DATA.md`).
+ 
+"# zippto-night-owl" 
+ 
